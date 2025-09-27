@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodaj Film - FilmOSfera</title>
+    <link rel="stylesheet" href="../Resources/CSS/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">🎬 FilmOSfera</h1>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Strona Główna</a>
+                <a href="filmy.html" class="nav-link">Filmy</a>
+                <a href="panel-logowania.html" class="nav-link">Zaloguj</a>
+                <a href="profil-uzytkownika.html" class="nav-link">Profil</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>Dodaj Nowy Film</h2>
+            <form id="movieForm">
+                <div class="form-group">
+                    <label for="tytul">Tytuł filmu:</label>
+                    <input type="text" id="tytul" name="tytul" required>
+                </div>
+                <div class="form-group">
+                    <label for="rezyser">Reżyser:</label>
+                    <input type="text" id="rezyser" name="rezyser">
+                </div>
+                <div class="form-group">
+                    <label for="rok_produkcji">Rok produkcji:</label>
+                    <input type="number" id="rok_produkcji" name="rok_produkcji" min="1900" max="2024">
+                </div>
+                <div class="form-group">
+                    <label for="gatunek">Gatunek:</label>
+                    <select id="gatunek" name="gatunek">
+                        <option value="">Wybierz gatunek</option>
+                        <option value="Akcja">Akcja</option>
+                        <option value="Komedia">Komedia</option>
+                        <option value="Dramat">Dramat</option>
+                        <option value="Horror">Horror</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Thriller">Thriller</option>
+                        <option value="Romans">Romans</option>
+                        <option value="Animacja">Animacja</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="opis">Opis filmu:</label>
+                    <textarea id="opis" name="opis"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Dodaj Film</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../Resources/JS/script.js"></script>
+</body>
+</html>

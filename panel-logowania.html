@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logowanie - FilmOSfera</title>
+    <link rel="stylesheet" href="../Resources/CSS/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">🎬 FilmOSfera</h1>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Strona Główna</a>
+                <a href="filmy.html" class="nav-link">Filmy</a>
+                <a href="panel-logowania.html" class="nav-link">Zaloguj</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>Logowanie</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="login">Login:</label>
+                    <input type="text" id="login" name="login" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Hasło:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Zaloguj się</button>
+            </form>
+            <p style="margin-top: 1rem; text-align: center;">
+                Nie masz konta? <a href="profil-uzytkownika.html">Zarejestruj się</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="../Resources/JS/script.js"></script>
+</body>
+</html>

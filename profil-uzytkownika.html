@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - FilmOSfera</title>
+    <link rel="stylesheet" href="../Resources/CSS/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">🎬 FilmOSfera</h1>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Strona Główna</a>
+                <a href="filmy.html" class="nav-link">Filmy</a>
+                <a href="panel-logowania.html" class="nav-link">Zaloguj</a>
+                <a href="profil-uzytkownika.html" class="nav-link">Profil</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>Rejestracja</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="imie">Imię:</label>
+                    <input type="text" id="imie" name="imie" required>
+                </div>
+                <div class="form-group">
+                    <label for="nazwisko">Nazwisko:</label>
+                    <input type="text" id="nazwisko" name="nazwisko" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login">Login:</label>
+                    <input type="text" id="login" name="login" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Hasło:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Zarejestruj się</button>
+            </form>
+            <p style="margin-top: 1rem; text-align: center;">
+                Masz już konto? <a href="panel-logowania.html">Zaloguj się</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="../Resources/JS/script.js"></script>
+</body>
+</html>
